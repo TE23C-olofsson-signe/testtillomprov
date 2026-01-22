@@ -10,14 +10,15 @@ public class DinoReview
 
     public void SetGrade()
     {
-        List<int>grade=[1,2,3,4,5]; 
-        Console.WriteLine(grade.Count);
-        bool point=false; 
-        string  set= Console.ReadLine(); 
-        while (!point)
+        Console.WriteLine("Skriv ett nummer mellan 1-5");
+        string set=Console.ReadLine(); 
+        int grade=0; 
+        int.TryParse(set,out  grade); 
+        if (grade>1&&grade<5)
         {
-           
+            Grade=grade; 
         }
+      
     }
     public void WriteText()
     {
