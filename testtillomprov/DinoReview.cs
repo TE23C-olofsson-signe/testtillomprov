@@ -18,14 +18,29 @@ public class DinoReview
         {
             Grade=grade; 
         }
+        else
+        {
+            Console.WriteLine("Skriv ett numer mellan 1-5");
+        }
       
     }
     public void WriteText()
     {
-        
+        Console.WriteLine("Skriv en recesiontext");
+        string text=Console.ReadLine(); 
+
+        if (!string.IsNullOrWhiteSpace(text))
+        {
+            ReviewText=text; 
+        }
+        else
+        {
+            Console.WriteLine("Skriv en recesion");
+        }
+
     }
     public string GetReview()
     {
-        return ReviewText; 
+        return $"Betyg;  {Grade}/5-{ReviewText}";  
     }
 }
