@@ -14,9 +14,9 @@ public class DinoReview
         string set=Console.ReadLine(); 
         int grade=0; 
         int.TryParse(set,out  grade); 
-        if (grade>1&&grade<5)
+        if (grade>=1&&grade<=5)
         {
-            Grade=grade; 
+            grade=grade; 
         }
         else
         {
