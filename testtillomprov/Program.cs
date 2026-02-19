@@ -1,4 +1,4 @@
-﻿using System.Net.WebSockets;
+﻿
 using testtillomprov;
 
 Console.WriteLine("Hur många dinosaurer vill du recencera");
@@ -48,3 +48,4 @@ while (a != ar)
     
 
 }
+Console.ReadLine(); 
